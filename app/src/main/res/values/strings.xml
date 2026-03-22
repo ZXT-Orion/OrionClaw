@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">OrionClaw</string>
+
+    <!-- Navigation -->
+    <string name="nav_chat">Chat</string>
+    <string name="nav_settings">Settings</string>
+
+    <!-- Chat Screen -->
+    <string name="chat_title">OrionClaw</string>
+    <string name="chat_clear">Clear chat</string>
+    <string name="chat_placeholder">Ask OrionClaw…</string>
+    <string name="chat_thinking">Thinking…</string>
+    <string name="chat_send">Send</string>
+    <string name="chat_copied">Copied</string>
+
+    <!-- Setup Screen -->
+    <string name="setup_title">AI Configuration</string>
+    <string name="setup_base_url">API Base URL</string>
+    <string name="setup_base_url_placeholder">https://api.anthropic.com</string>
+    <string name="setup_base_url_empty_hint">Leave empty = official Anthropic API</string>
+    <string name="setup_api_key">API Key</string>
+    <string name="setup_api_key_placeholder">sk-…</string>
+    <string name="setup_model">Model</string>
+    <string name="setup_save">Save</string>
+    <string name="setup_show">Show</string>
+    <string name="setup_hide">Hide</string>
+    <string name="setup_provider_anthropic">Anthropic protocol</string>
+    <string name="setup_provider_openai">OpenAI protocol</string>
+    <string name="setup_provider_google">Gemini (OpenAI compat)</string>
+    <string name="setup_provider_custom">OpenAI-compatible protocol</string>
+    <string name="setup_supported_providers">Supports Anthropic, OpenAI, Gemini, and any OpenAI-compatible API.</string>
+
+    <!-- Settings Screen -->
+    <string name="settings_title">Settings</string>
+    <string name="settings_ai_provider">AI Provider</string>
+    <string name="settings_configure_ai">Configure AI Model</string>
+
+    <!-- Accessibility Status in Settings -->
+    <string name="settings_accessibility">Accessibility Service</string>
+    <string name="settings_a11y_enabled">Enabled — Screen reading and device control available</string>
+    <string name="settings_a11y_disabled">Not enabled — Tap to open system settings</string>
+    <string name="settings_a11y_required">Required for screen reading, screenshot, and device control</string>
+
+    <!-- Security Panel -->
+    <string name="security_title">Security Control</string>
+    <string name="security_device_ops">Device Operations</string>
+    <string name="security_capabilities">Capabilities</string>
+    <string name="security_capabilities_hint">Each capability is OFF by default. Enable only what you need.</string>
+    <string name="security_external">External Interface</string>
+    <string name="security_external_hint">Allow other apps to call OrionClaw</string>
+    <string name="security_authorized_apps">Authorized Apps</string>
+    <string name="security_apps_count">%d apps ></string>
+    <string name="security_kill_stop">EMERGENCY STOP</string>
+    <string name="security_kill_resume">STOPPED — Tap to Resume</string>
+    <string name="security_perm_deny">Deny</string>
+    <string name="security_perm_ask">Ask</string>
+    <string name="security_perm_allow">Allow</string>
+
+    <!-- Capability labels & descriptions -->
+    <string name="cap_screen_read">Screen Reading</string>
+    <string name="cap_screen_read_desc">Read screen content as text (UI tree)</string>
+    <string name="cap_screenshot">Screenshot</string>
+    <string name="cap_screenshot_desc">Capture screen as image</string>
+    <string name="cap_device_control">Device Control</string>
+    <string name="cap_device_control_desc">Tap, type, swipe, navigate</string>
+    <string name="cap_app_manage">App Management</string>
+    <string name="cap_app_manage_desc">Open and list installed apps</string>
+
+    <!-- Permission Dialog -->
+    <string name="perm_dialog_title">OrionClaw requests operation</string>
+    <string name="perm_dialog_action">Action: %s\n\n%s</string>
+    <string name="perm_dialog_allow">Allow</string>
+    <string name="perm_dialog_deny">Deny</string>
+
+    <!-- Accessibility Onboarding -->
+    <string name="onboarding_title">Accessibility Service</string>
+    <string name="onboarding_desc">OrionClaw needs the Accessibility Service to read screen content and operate your phone. This is the core capability that makes OrionClaw different from a regular chat app.</string>
+    <string name="onboarding_enabled">Enabled</string>
+    <string name="onboarding_not_enabled">Not Enabled</string>
+    <string name="onboarding_enabled_desc">Accessibility Service is active. OrionClaw can read and operate your phone.</string>
+    <string name="onboarding_not_enabled_desc">Enable it in Settings to unlock screen reading and device control.</string>
+    <string name="onboarding_features_title">What this enables:</string>
+    <string name="onboarding_feature_read">Read screen content as text (like adb uiautomator)</string>
+    <string name="onboarding_feature_tap">Tap buttons and UI elements</string>
+    <string name="onboarding_feature_type">Type text into input fields</string>
+    <string name="onboarding_feature_swipe">Swipe and scroll</string>
+    <string name="onboarding_feature_screenshot">Take screenshots (Android 11+)</string>
+    <string name="onboarding_caps_off_hint">All capabilities are OFF by default. You control which ones to enable in Settings.</string>
+    <string name="onboarding_open_settings">Open Accessibility Settings</string>
+    <string name="onboarding_skip">Skip for now</string>
+    <string name="onboarding_continue">Continue</string>
+
+    <!-- Kill Switch Notification -->
+    <string name="killswitch_active_title">OrionClaw Stopped</string>
+    <string name="killswitch_running_title">OrionClaw Running</string>
+    <string name="killswitch_active_text">Tap to resume</string>
+    <string name="killswitch_running_text">Tap to emergency stop</string>
+    <string name="killswitch_action_resume">Resume</string>
+    <string name="killswitch_action_stop">Emergency Stop</string>
+
+    <!-- Foreground Service -->
+    <string name="foreground_title">OrionClaw</string>
+    <string name="foreground_text">Running in background</string>
+
+    <!-- Accessibility Service -->
+    <string name="accessibility_service_description">OrionClaw uses the Accessibility Service to read screen content and perform device operations such as tapping, typing, and swiping, acting as your AI phone assistant.</string>
+</resources>

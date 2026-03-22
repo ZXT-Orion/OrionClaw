@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    OrionClaw Accessibility Service Config
+    For device control: reading UI tree + performing actions
+    canPerformGestures: tap/swipe operations
+    canRetrieveWindowContent: reading screen content (snapshot)
+    flagReportViewIds: get view resource IDs for better element identification
+-->
+<accessibility-service xmlns:android="http://schemas.android.com/apk/res/android"
+    android:accessibilityEventTypes="typeWindowStateChanged|typeWindowContentChanged"
+    android:accessibilityFeedbackType="feedbackGeneric"
+    android:accessibilityFlags="flagReportViewIds|flagIncludeNotImportantViews|flagRequestFilterKeyEvents"
+    android:canPerformGestures="true"
+    android:canRetrieveWindowContent="true"
+    android:notificationTimeout="100"
+    android:settingsActivity="com.orion.orionclaw.MainActivity"
+    android:description="@string/accessibility_service_description" />
